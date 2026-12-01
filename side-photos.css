@@ -1,0 +1,4 @@
+.artichoke-side-photo { position: fixed; top: 50%; transform: translateY(-50%); width: min(16vw, 260px); max-height: 65vh; object-fit: contain; border-radius: 12px; pointer-events: none; z-index: 0; display: none; }
+.artichoke-side-photo[data-side="left"] { left: 18px; }
+.artichoke-side-photo[data-side="right"] { right: 18px; }
+@media (min-width: 1280px) { .artichoke-side-photo[data-fit="yes"] { display: block; } }

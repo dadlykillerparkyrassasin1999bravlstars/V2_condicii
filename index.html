@@ -1,0 +1,511 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>АРТИШОК — открой новые вкусы</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="side-photos.css">
+</head>
+
+<body>
+
+<!-- Верхнее меню -->
+<header id="navigation" hidden>
+    <button class="logo" data-go="home">АРТИШОК</button>
+
+        <nav>
+    <button data-go="profile">Профиль</button>
+    <button data-go="taste">Подобрать рецепт</button>
+    <button data-go="history">История запросов</button>
+    <button data-go="favorites">♡ Избранное</button>
+</nav>
+    </nav>
+</header>
+
+<main>
+
+    <!-- ЭКРАН 1. РЕГИСТРАЦИЯ -->
+
+    <section id="registration" class="screen active">
+
+        <h1 class="brand">АРТИШОК</h1>
+        <p class="subtitle">Открой новые вкусы</p>
+
+        <div class="registration-layout">
+
+            <aside class="fact-card">
+                <h3>Определим ваш вкус дня</h3>
+                <p>Откройте новые идеи для приготовления любимых блюд.</p>
+            </aside>
+
+            <form id="registration-form" class="panel">
+
+                <h2>Регистрация</h2>
+
+                <label for="login">Логин</label>
+                <input id="login"
+                       type="text"
+                       placeholder="Придумайте логин"
+                       required>
+
+                <label for="password">Пароль</label>
+                <input id="password"
+                       type="password"
+                       placeholder="Демонстрационный пароль"
+                       required>
+
+                <button type="submit" class="primary-button">
+                    Продолжить →
+                </button>
+
+                <p class="small-text">
+                    Демонстрационная версия.
+                    Используйте вымышленные данные.
+                    Пароль не сохраняется.
+                </p>
+
+            </form>
+
+            <aside class="fact-card">
+                <h3>Что вам сейчас по вкусу?</h3>
+                <p>Выберите вкус и текстуру — а мы подскажем, что приготовить.</p>
+            </aside>
+
+        </div>
+
+    </section>
+
+
+    <!-- ЭКРАН 2. АНКЕТА -->
+
+    <section id="questionnaire" class="screen" hidden>
+
+        <h1 class="brand">АРТИШОК</h1>
+        <p class="subtitle">Настройка персонального профиля</p>
+
+        <form id="questionnaire-form" class="panel questionnaire">
+
+            <h2>Давайте познакомимся</h2>
+
+            <div class="form-grid">
+
+                <div>
+                    <label for="first-name">Имя</label>
+                    <input id="first-name" type="text" required>
+                </div>
+
+                <div>
+                    <label for="last-name">Фамилия</label>
+                    <input id="last-name" type="text" required>
+                </div>
+
+                <div>
+                    <label for="age">Возраст</label>
+                    <input id="age" type="number" min="1" max="120" required>
+                </div>
+
+                <div>
+                    <label for="gender">Гендер</label>
+
+                    <select id="gender">
+                        <option value="">Не выбрано</option>
+                        <option>Мужской</option>
+                        <option>Женский</option>
+                        <option>Другой</option>
+                        <option>Не указывать</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <h3>Ваши аллергии</h3>
+
+            <div id="allergy-options" class="tag-group"></div>
+
+            <h3>Непереносимости</h3>
+
+            <div id="intolerance-options" class="tag-group"></div>
+
+            <h3>Исключаемые продукты</h3>
+
+            <div id="excluded-options" class="tag-group"></div>
+
+            <label for="other-products">
+                Дополнительные ограничения
+            </label>
+
+            <textarea id="other-products"
+                      placeholder="Укажите другие исключаемые ингредиенты"></textarea>
+
+            <p class="small-text">
+                Для проверки прототипа используйте вымышленные данные.
+                Фильтрация не гарантирует безопасность при аллергиях.
+            </p>
+
+            <button type="submit" class="primary-button">
+                Сохранить и продолжить →
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- ЭКРАН 3. ГЛАВНАЯ СТРАНИЦА -->
+
+    <section id="home" class="screen" hidden>
+
+        <div class="hero">
+
+            <p class="eyebrow">ВАШ ПЕРСОНАЛЬНЫЙ ПОМОЩНИК</p>
+
+            <h1 id="welcome-title">
+                Не знаете, что приготовить?
+            </h1>
+
+            <h2>Начните со вкуса, а не с названия блюда.</h2>
+
+            <p>
+                АРТИШОК помогает открывать новые блюда,
+                учитывая ваши вкусовые предпочтения
+                и пищевые особенности.
+            </p>
+
+            <button class="primary-button" data-go="taste">
+                Подобрать рецепт →
+            </button>
+
+        </div>
+
+        <div class="feature-grid">
+
+            <article class="panel">
+                <span>01</span>
+                <h3>Выберите вкус</h3>
+                <p>Определите, чего вам хочется сегодня.</p>
+            </article>
+
+            <article class="panel">
+                <span>02</span>
+                <h3>Откройте рецепт</h3>
+                <p>Получите несколько вариантов блюд.</p>
+            </article>
+
+            <article class="panel">
+                <span>03</span>
+                <h3>Приготовьте блюдо</h3>
+                <p>Следуйте простой инструкции.</p>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- ЭКРАН 4. ВЫБОР ВКУСА -->
+
+    <section id="taste" class="screen" hidden>
+
+        <p class="step">ШАГ 01 / 02</p>
+
+        <div class="progress-track">
+            <div class="progress-half"></div>
+        </div>
+
+        <h1>Какого вкуса вам хочется?</h1>
+
+        <aside class="fact-card">
+            Кислый вкус характерен для цитрусовых,
+            некоторых ягод и ферментированных продуктов.
+        </aside>
+
+        <div class="choice-grid">
+
+            <button class="choice-card" data-taste="sweet">
+                <span class="emoji">🍯</span>
+                <h2>Сладкое</h2>
+                <p>Мягкие сладкие вкусы</p>
+            </button>
+
+            <button class="choice-card" data-taste="sour">
+                <span class="emoji">🍋</span>
+                <h2>Кислое</h2>
+                <p>Яркие и свежие сочетания</p>
+            </button>
+
+            <button class="choice-card" data-taste="spicy">
+                <span class="emoji">🌶️</span>
+                <h2>Острое</h2>
+                <p>Пикантные блюда</p>
+            </button>
+
+            <button class="choice-card" data-taste="salty">
+                <span class="emoji">🧂</span>
+                <h2>Солёное</h2>
+                <p>Выразительные вкусы</p>
+            </button>
+
+        </div>
+
+        <button class="secondary-button" data-go="home">
+            ← На главную
+        </button>
+
+    </section>
+
+
+    <!-- ЭКРАН 5. ВЫБОР КОНСИСТЕНЦИИ -->
+
+    <section id="texture" class="screen" hidden>
+
+        <p class="step">ШАГ 02 / 02</p>
+
+        <div class="progress-track">
+            <div class="progress-full"></div>
+        </div>
+
+        <h1>Какую текстуру выбираете?</h1>
+
+        <p id="selected-taste" class="subtitle"></p>
+
+        <div class="choice-grid texture-grid">
+
+            <button class="choice-card" data-texture="solid">
+                <span class="emoji">🥪</span>
+                <h2>Плотное</h2>
+                <p>Блюда, сохраняющие форму</p>
+            </button>
+
+            <button class="choice-card" data-texture="crumbly">
+                <span class="emoji">🍚</span>
+                <h2>Рассыпчатое</h2>
+                <p>Крупы и рассыпчатые блюда</p>
+            </button>
+
+            <button class="choice-card centered-card"
+                    data-texture="liquid">
+                <span class="emoji">🥣</span>
+                <h2>Жидкое</h2>
+                <p>Супы, смузи и другие блюда</p>
+            </button>
+
+        </div>
+
+        <aside class="fact-card">
+            Даже одинаковые ингредиенты могут создавать
+            разные вкусовые ощущения благодаря текстуре.
+        </aside>
+
+        <button class="secondary-button" data-go="taste">
+            ← Изменить вкус
+        </button>
+
+    </section>
+
+
+    <!-- ЭКРАН 6. РЕКОМЕНДАЦИИ -->
+
+    <section id="results" class="screen" hidden>
+
+        <h1>Ваши рецепты готовы</h1>
+
+        <p id="selected-tags" class="subtitle"></p>
+
+        <p id="result-count"></p>
+
+        <div id="recipe-grid" class="recipe-grid">
+            <!-- Карточки создаются через JavaScript -->
+        </div>
+
+        <button id="show-more" class="secondary-button" hidden>
+            Показать ещё
+        </button>
+
+        <button class="primary-button" data-go="taste">
+            Подобрать заново
+        </button>
+
+    </section>
+
+
+    <!-- ЭКРАН 7. ПОДРОБНЫЙ РЕЦЕПТ -->
+
+    <section id="recipe-details" class="screen" hidden>
+
+        <button id="back-to-recipes" class="secondary-button">
+            ← Назад к рецептам
+        </button>
+
+        <article class="panel recipe-details">
+
+            <img id="detail-image" alt="Фотография блюда">
+
+            <h1 id="detail-name"></h1>
+
+            <div id="detail-tags" class="tag-group"></div>
+
+            <p id="detail-time"></p>
+
+            <p id="detail-description"></p>
+
+        </article>
+
+        <article class="panel">
+
+            <h2>Ингредиенты</h2>
+
+            <div id="detail-ingredients"></div>
+
+        </article>
+
+        <article class="panel">
+
+            <h2>Приготовление</h2>
+
+            <ol id="detail-steps"></ol>
+
+        </article>
+
+        <aside class="fact-card">
+
+            <h3>Почему выбран этот рецепт?</h3>
+
+            <p id="detail-reason"></p>
+
+        </aside>
+
+        <button id="like-recipe" class="primary-button">
+            ♡ Мне нравится этот рецепт
+        </button>
+
+    </section>
+
+
+    <!-- ЭКРАН 8. ПРОФИЛЬ -->
+
+    <section id="profile" class="screen" hidden>
+
+        <h1>Ваш профиль</h1>
+
+        <article class="panel profile-header">
+
+            <img src="images/avatar.svg"
+                 class="avatar"
+                 alt="Аватарка котика">
+
+            <div>
+                <h2 id="profile-login"></h2>
+                <p id="profile-name"></p>
+                <p id="profile-info"></p>
+            </div>
+
+        </article>
+
+        <article class="panel">
+
+            <h2>Ваши аллергии</h2>
+
+            <div id="profile-allergies" class="tag-group"></div>
+
+        </article>
+
+        <article class="panel">
+
+            <h2>Непереносимости</h2>
+
+            <div id="profile-intolerances" class="tag-group"></div>
+
+        </article>
+
+        <article class="panel">
+
+            <h2>Исключаемые продукты</h2>
+
+            <div id="profile-excluded" class="tag-group"></div>
+
+        </article>
+
+        <article class="panel">
+
+            <h2>История предпочтений</h2>
+
+            <div id="profile-statistics"></div>
+
+        </article>
+
+        <button id="edit-profile" class="primary-button">
+            Редактировать профиль
+        </button>
+
+        <button id="logout" class="secondary-button">
+            Выйти из профиля
+        </button>
+
+    </section>
+
+
+    <!-- ЭКРАН 9. ИСТОРИЯ ЗАПРОСОВ -->
+
+    <section id="history" class="screen" hidden>
+
+        <h1>История ваших вкусов</h1>
+
+        <aside class="fact-card">
+            Здесь хранятся ваши прошлые запросы —
+            чтобы было проще вернуться к любимому сочетанию.
+        </aside>
+
+        <input id="history-search"
+               type="search"
+               placeholder="Поиск по истории...">
+
+        <div id="history-list">
+            <!-- История создаётся через JavaScript -->
+        </div>
+
+        <button id="clear-history" class="secondary-button">
+            Очистить историю
+        </button>
+
+    </section>
+
+
+<!-- ЭКРАН 10. ИЗБРАННОЕ -->
+
+<section id="favorites" class="screen" hidden>
+
+    <h1>Ваши любимые рецепты</h1>
+
+    <aside class="fact-card">
+        Здесь собраны блюда, которые вам понравились.
+        Возвращайтесь к любимым рецептам в любое время.
+    </aside>
+
+    <p id="favorites-count"></p>
+
+    <div id="favorites-grid" class="recipe-grid">
+    </div>
+
+    <button class="primary-button" data-go="taste">
+        Найти новые рецепты →
+    </button>
+
+</section>
+
+
+</main>
+
+<footer>
+    <p>АРТИШОК © 2026</p>
+    <p>Интерактивный демонстрационный прототип</p>
+</footer>
+
+<script src="side-photos.js"></script>
+</body>
+</html>
+
